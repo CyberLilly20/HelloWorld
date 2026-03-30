@@ -5,6 +5,10 @@ public class HelloWorld {
         System.out.println("Hello World!");
 
         System.out.println("Hello Liljana!");
+
+        System.out.println("Hello Alina :)");
+
+        System.out.println("Hello Anders :)");
     }
 
 }
